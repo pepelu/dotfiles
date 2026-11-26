@@ -18,7 +18,7 @@ set $menu bemenu-run \
 | xargs swaymsg exec --
 
 # Color configuration
-include themes/base16-gruvbox-material-dark-medium.config
+include colorscheme
 
 # Visual configuration
 default_border pixel
@@ -222,4 +222,6 @@ bar {
         }
 }
 
-include /etc/sway/config.d/*
+include /usr/share/sway/config.d/*.conf
+include /etc/sway/config.d/*.conf
+include ${XDG_CONFIG_HOME:-$HOME/.config}/sway/config.d/*.conf

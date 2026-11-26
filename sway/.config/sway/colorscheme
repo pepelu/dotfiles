@@ -10,3 +10,11 @@ set $blue     #7daea3
 set $purple   #d3869b
 set $aqua     #89b482
 set $darkgray #282828
+
+# Gruvbox Theme         Border      BG          Text    Indicator   Child Border
+client.focused          $orange     $orange     $bg     $orange     $orange
+client.focused_inactive $aqua       $aqua       $bg     $aqua       $aqua
+client.unfocused        $bg         $bg         $bg     $bg         $bg
+client.urgent           $red        $red        $bg     $red        $red
+client.placeholder      $bg         $bg         $bg     $bg         $bg
+client.background       $bg
