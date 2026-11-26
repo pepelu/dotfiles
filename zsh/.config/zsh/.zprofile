@@ -1,3 +1,3 @@
 # Enable GNOME keyring and ssh-agent
-# Should already be set by the systemd module but that doesn't work
-export SSH_AUTH_SOCK=$(ss -a | grep gcr/ssh | awk '{print $5}')
+# gcr-ssh-agent.socket (systemd user unit) listens at a fixed path
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
